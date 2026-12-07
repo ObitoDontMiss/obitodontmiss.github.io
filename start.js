@@ -5,7 +5,7 @@
   var WA = "2349032991927";
   var EMAIL = "obitoisleslie004@gmail.com";
   var TG = ""; // Telegram username without @; empty hides every Telegram button
-  var services = ["Free X presence check", "Engine Setup", "Engine Run", "Engine Quarter", "Community management", "AMA and Space recaps", "DontMiss Guard (Telegram)", "Free Telegram check", "AI data work", "Not sure yet"];
+  var services = ["Free X presence check", "Engine Setup", "Engine Run", "Engine Quarter", "Free community check", "Community launch sprint", "Community growth", "AMA and Space recaps", "DontMiss Guard (Telegram)", "Free Telegram check", "AI data work", "Not sure yet"];
   var d = document.createElement("dialog");
   d.setAttribute("aria-labelledby", "st-title");
   d.innerHTML =
