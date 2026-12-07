@@ -1,5 +1,5 @@
 // "Start" flow: any element with data-start="<service>" opens a short form.
-// Contact order (GotMotion, 8 Dec 2026): email first, then X, then Telegram, WhatsApp last.
+// Contact order (GotMotion, 7 Dec 2026): email first, then X, then Telegram, WhatsApp last.
 // Sending opens an email with the brief filled in; the other routes copy the brief first.
 (function () {
   var WA = "2349032991927";
