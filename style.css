@@ -149,3 +149,64 @@ footer{border-top:1px solid var(--ln)}
 
 @media(max-width:900px){.svcs,.grid3,.steps,.tiers,.proof,.pkg .facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.svc.lead{grid-column:span 2}.tier.main{transform:none}.tier.main:hover{transform:translateY(-3px)}}
 @media(max-width:600px){.hero,.svcs,.grid3,.steps,.tiers,.proof,.rules,.detail,.pkg .facts{grid-template-columns:minmax(0,1fr)}.svc.lead{grid-column:auto}}
+
+/* value sections (8 Dec 2026): what a founder is paying for, counted and shown */
+.layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.layer{background:var(--bg);border:1px solid var(--ln);border-radius:18px;padding:22px;position:relative}
+.layer .when{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ac);background:var(--tint);border-radius:999px;padding:4px 10px;margin-bottom:10px}
+.layer ul{margin:10px 0 0;padding-left:18px;color:var(--mu)}
+.layer li{margin-bottom:8px}
+.layer li b{color:var(--ink);font-weight:600}
+.count{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:22px}
+.count div{background:var(--bg);border:1px solid var(--ln);border-radius:16px;padding:16px;text-align:left}
+.count b{display:block;font-size:clamp(26px,3.4vw,34px);line-height:1.1;color:var(--ac);font-weight:700}
+.count span{display:block;color:var(--mu);font-size:14px;margin-top:6px}
+.two{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(20px,4vw,48px);align-items:center}
+.rep{background:var(--bg);border:1px solid var(--ln);border-radius:20px;padding:20px;box-shadow:0 24px 48px -28px var(--shadow)}
+.rep .rh{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mu);margin-bottom:12px}
+.rep .rh b{color:var(--ink)}
+.rep .m{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rep .m div{background:var(--sf);border-radius:12px;padding:10px 12px;font-size:13px;color:var(--mu)}
+.rep .m b{display:block;font-size:20px;color:var(--ink)}
+.rep .m i{font-style:normal;color:var(--ok-ink);font-weight:600;font-size:12px}
+.rep h4{margin:14px 0 6px;font-size:14px}
+.rep p{margin:0 0 6px;font-size:14px;color:var(--mu)}
+.fit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:22px}
+.fit>div{border:1px solid var(--ln);border-radius:18px;padding:22px;background:var(--bg)}
+.fit ul{list-style:none;margin:10px 0 0;padding:0}
+.fit li{position:relative;padding-left:28px;margin-bottom:10px;color:var(--mu)}
+.fit li::before{position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700}
+.fit .yes li::before{content:"\2713";background:var(--ok-bg);color:var(--ok-ink)}
+.fit .no li::before{content:"\2715";background:var(--wait-bg);color:var(--wait-ink)}
+.cmpw{overflow-x:auto;margin-top:22px;border:1px solid var(--ln);border-radius:18px;background:var(--bg)}
+.cmp{width:100%;border-collapse:collapse;min-width:560px;font-size:15px}
+.cmp th,.cmp td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--ln);vertical-align:top}
+.cmp tr:last-child td{border-bottom:0}
+.cmp th{font-size:13px;color:var(--mu);font-weight:600}
+.cmp th.us,.cmp td.us{background:var(--tint);color:var(--ink);font-weight:600}
+.cmp td{color:var(--mu)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.feat div{background:var(--bg);border:1px solid var(--ln);border-radius:18px;padding:20px}
+.feat h3{margin-bottom:6px}
+.feat code{font-size:13px;background:var(--tint);color:var(--ac);border-radius:6px;padding:1px 6px}
+.packs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.packs span{border:1px solid var(--ln);background:var(--bg);border-radius:999px;padding:6px 12px;font-size:14px;color:var(--mu)}
+/* Telegram mock on the guard page */
+.tg{background:var(--sf);border:1px solid var(--ln);border-radius:22px;padding:16px;box-shadow:0 30px 60px -30px var(--shadow);display:grid;gap:10px}
+.tg .th{display:flex;justify-content:space-between;font-size:13px;color:var(--mu);padding:2px 4px}
+.tg .msg{background:var(--bg);border:1px solid var(--ln);border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:14px;max-width:92%}
+.tg .msg .n{display:block;font-size:12px;font-weight:600;color:var(--a2);margin-bottom:2px}
+.tg .msg.bot{margin-left:auto;border-radius:14px 14px 4px 14px;background:var(--tint)}
+.tg .msg.bot .n{color:var(--ac)}
+.tg .msg.team{border-left:3px solid #D9534F}
+.tg .msg.team .n{color:#C0392B}
+@media(prefers-color-scheme:dark){.tg .msg.team .n{color:#FF9A8F}}
+@media(max-width:900px){.layers,.feat{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.count{grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.layers,.feat,.fit{grid-template-columns:minmax(0,1fr)}.count{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+/* two flagships side by side, three services below (8 Dec 2026) */
+.svcs{grid-template-columns:repeat(6,minmax(0,1fr))}
+.svc{grid-column:span 2}
+.svc.lead{grid-column:span 3}
+@media(max-width:900px){.svcs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.svc{grid-column:auto}.svc.lead{grid-column:span 2}}
+@media(max-width:600px){.svcs{grid-template-columns:minmax(0,1fr)}.svc.lead{grid-column:auto}}
+[hidden]{display:none!important}
